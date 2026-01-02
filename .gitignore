@@ -1,0 +1,4 @@
+# Development files
+.zig-cache/
+zig-out/
+.tree.lua
