@@ -12,7 +12,7 @@ This library is subject to change.
 1) Add neo4j.zig as a dependency in your `build.zig.zon`:
 
 ```bash
-zig fetch --save git+http://github.com/thermbomo/neo4j.zig#main
+zig fetch --save git+https://github.com/thermbomo/neo4j.zig#main
 ```
 
 2) In your `build.zig`, add the `neo4j` module as a dependency
